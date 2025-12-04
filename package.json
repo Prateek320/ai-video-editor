@@ -1,0 +1,22 @@
+{
+  "name": "video-editor-chatbot",
+  "version": "0.1.0",
+  "description": "A chatbot-based video editing tool",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node backend/server.js",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd frontend && npm install"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "fluent-ffmpeg": "^2.1.2",
+    "multer": "^1.4.5-lts.1",
+    "socket.io": "^4.7.2",
+    "@anthropic-ai/sdk": "^0.17.1",
+    "dotenv": "^16.3.1",
+    "concurrently": "^8.2.1"
+  }
+}
